@@ -1,2 +1,2 @@
-# AI_Embeddings
-AI_embedding in google colab 
+#AI & Analytics work 
+all the python codes are written in google colab
